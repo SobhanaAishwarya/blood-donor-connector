@@ -270,4 +270,4 @@ Validation errors return `{ success:false, errors:{ field: message } }`.
 
 ---
 
-© 2026 Kantapalli Sobhana Aishwarya. All rights reserved. Shared for portfolio viewing; please ask before reusing.
+© 2026 Kantapalli Sobhana Aishwarya. All rights reserved. Shared for portfolio viewing only; copying, reuse or redistribution without written permission is not allowed. See [LICENSE](LICENSE).
